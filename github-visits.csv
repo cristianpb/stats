@@ -1,6 +1,4 @@
 date,repository,clones,views
-2026-11-21,alchemy-machine,0,0
-2026-11-22,alchemy-machine,0,0
 2026-11-23,alchemy-machine,0,0
 2026-11-24,alchemy-machine,0,0
 2026-11-25,alchemy-machine,0,0
@@ -13,7 +11,8 @@ date,repository,clones,views
 2026-12-02,alchemy-machine,0,0
 2026-12-03,alchemy-machine,0,0
 2026-12-04,alchemy-machine,0,1
-2026-11-22,analytics-google,13,4
+2026-12-05,alchemy-machine,1,0
+2026-12-06,alchemy-machine,1,0
 2026-11-23,analytics-google,4,0
 2026-11-24,analytics-google,17,2
 2026-11-25,analytics-google,16,1
@@ -27,6 +26,7 @@ date,repository,clones,views
 2026-12-03,analytics-google,18,0
 2026-12-04,analytics-google,3,0
 2026-12-05,analytics-google,6,1
+2026-12-06,analytics-google,11,0
 2026-11-14,aws-lambda-cv,0,4
 2026-11-15,aws-lambda-cv,0,0
 2026-11-16,aws-lambda-cv,0,0
@@ -41,7 +41,6 @@ date,repository,clones,views
 2026-11-25,aws-lambda-cv,0,0
 2026-11-26,aws-lambda-cv,0,0
 2026-11-27,aws-lambda-cv,0,0
-2026-11-22,cristianpb,8,11
 2026-11-23,cristianpb,8,1
 2026-11-24,cristianpb,0,0
 2026-11-25,cristianpb,0,0
@@ -55,7 +54,7 @@ date,repository,clones,views
 2026-12-03,cristianpb,0,0
 2026-12-04,cristianpb,0,0
 2026-12-05,cristianpb,1,0
-2026-11-22,cristianpb.github.io,9,0
+2026-12-06,cristianpb,0,0
 2026-11-23,cristianpb.github.io,18,0
 2026-11-24,cristianpb.github.io,1,0
 2026-11-25,cristianpb.github.io,0,0
@@ -69,7 +68,7 @@ date,repository,clones,views
 2026-12-03,cristianpb.github.io,0,0
 2026-12-04,cristianpb.github.io,2,0
 2026-12-05,cristianpb.github.io,2,0
-2026-11-21,dataiku-dss-docker,0,0
+2026-12-06,cristianpb.github.io,1,0
 2026-11-22,dataiku-dss-docker,0,0
 2026-11-23,dataiku-dss-docker,0,0
 2026-11-24,dataiku-dss-docker,0,0
@@ -83,6 +82,7 @@ date,repository,clones,views
 2026-12-02,dataiku-dss-docker,0,0
 2026-12-03,dataiku-dss-docker,0,0
 2026-12-04,dataiku-dss-docker,0,0
+2026-12-05,dataiku-dss-docker,0,0
 2026-11-22,datalab.mi,0,0
 2026-11-23,datalab.mi,0,0
 2026-11-24,datalab.mi,0,0
@@ -97,7 +97,6 @@ date,repository,clones,views
 2026-12-03,datalab.mi,0,0
 2026-12-04,datalab.mi,1,0
 2026-12-05,datalab.mi,1,0
-2026-11-21,deces-backend,0,0
 2026-11-22,deces-backend,0,0
 2026-11-23,deces-backend,0,0
 2026-11-24,deces-backend,0,0
@@ -111,6 +110,7 @@ date,repository,clones,views
 2026-12-02,deces-backend,0,0
 2026-12-03,deces-backend,0,0
 2026-12-04,deces-backend,0,0
+2026-12-05,deces-backend,0,0
 2026-11-22,deces-dataprep,0,0
 2026-11-23,deces-dataprep,0,0
 2026-11-24,deces-dataprep,0,0
@@ -125,8 +125,6 @@ date,repository,clones,views
 2026-12-03,deces-dataprep,0,0
 2026-12-04,deces-dataprep,0,0
 2026-12-05,deces-dataprep,0,1
-2026-11-21,deces-ui,0,0
-2026-11-22,deces-ui,0,0
 2026-11-23,deces-ui,0,0
 2026-11-24,deces-ui,0,0
 2026-11-25,deces-ui,1,0
@@ -139,8 +137,8 @@ date,repository,clones,views
 2026-12-02,deces-ui,0,0
 2026-12-03,deces-ui,0,0
 2026-12-04,deces-ui,0,0
-2026-11-21,dotfiles,0,0
-2026-11-22,dotfiles,2,0
+2026-12-05,deces-ui,1,0
+2026-12-06,deces-ui,0,0
 2026-11-23,dotfiles,1,1
 2026-11-24,dotfiles,3,0
 2026-11-25,dotfiles,1,0
@@ -153,7 +151,8 @@ date,repository,clones,views
 2026-12-02,dotfiles,0,1
 2026-12-03,dotfiles,2,1
 2026-12-04,dotfiles,1,1
-2026-11-21,enkontext,0,0
+2026-12-05,dotfiles,1,0
+2026-12-06,dotfiles,3,1
 2026-11-22,enkontext,0,0
 2026-11-23,enkontext,0,0
 2026-11-24,enkontext,0,0
@@ -167,7 +166,7 @@ date,repository,clones,views
 2026-12-02,enkontext,1,0
 2026-12-03,enkontext,0,0
 2026-12-04,enkontext,1,0
-2026-11-22,goaccess,0,0
+2026-12-05,enkontext,0,0
 2026-11-23,goaccess,0,0
 2026-11-24,goaccess,1,0
 2026-11-25,goaccess,0,0
@@ -181,6 +180,7 @@ date,repository,clones,views
 2026-12-03,goaccess,0,0
 2026-12-04,goaccess,0,0
 2026-12-05,goaccess,0,0
+2026-12-06,goaccess,0,0
 2026-11-22,gswsr,0,0
 2026-11-23,gswsr,0,0
 2026-11-24,gswsr,0,0
@@ -195,8 +195,6 @@ date,repository,clones,views
 2026-12-03,gswsr,0,0
 2026-12-04,gswsr,1,0
 2026-12-05,gswsr,1,0
-2026-11-21,hubot-ratp,0,0
-2026-11-22,hubot-ratp,0,0
 2026-11-23,hubot-ratp,0,1
 2026-11-24,hubot-ratp,0,0
 2026-11-25,hubot-ratp,0,0
@@ -209,7 +207,8 @@ date,repository,clones,views
 2026-12-02,hubot-ratp,0,0
 2026-12-03,hubot-ratp,0,0
 2026-12-04,hubot-ratp,0,0
-2026-11-22,hubot-velib,0,0
+2026-12-05,hubot-ratp,0,0
+2026-12-06,hubot-ratp,1,0
 2026-11-23,hubot-velib,0,0
 2026-11-24,hubot-velib,0,0
 2026-11-25,hubot-velib,0,0
@@ -223,8 +222,7 @@ date,repository,clones,views
 2026-12-03,hubot-velib,0,0
 2026-12-04,hubot-velib,0,0
 2026-12-05,hubot-velib,0,0
-2026-11-21,infolettre-lab-ia,0,0
-2026-11-22,infolettre-lab-ia,0,0
+2026-12-06,hubot-velib,0,0
 2026-11-23,infolettre-lab-ia,0,0
 2026-11-24,infolettre-lab-ia,0,0
 2026-11-25,infolettre-lab-ia,0,0
@@ -237,7 +235,8 @@ date,repository,clones,views
 2026-12-02,infolettre-lab-ia,0,0
 2026-12-03,infolettre-lab-ia,0,0
 2026-12-04,infolettre-lab-ia,0,0
-2026-11-21,judilibre-stats,0,0
+2026-12-05,infolettre-lab-ia,0,1
+2026-12-06,infolettre-lab-ia,0,1
 2026-11-22,judilibre-stats,0,0
 2026-11-23,judilibre-stats,0,0
 2026-11-24,judilibre-stats,0,0
@@ -251,7 +250,7 @@ date,repository,clones,views
 2026-12-02,judilibre-stats,0,0
 2026-12-03,judilibre-stats,0,0
 2026-12-04,judilibre-stats,0,0
-2026-11-21,logs-analysis,0,0
+2026-12-05,judilibre-stats,1,0
 2026-11-22,logs-analysis,1,0
 2026-11-23,logs-analysis,0,0
 2026-11-24,logs-analysis,0,0
@@ -265,6 +264,7 @@ date,repository,clones,views
 2026-12-02,logs-analysis,0,0
 2026-12-03,logs-analysis,0,0
 2026-12-04,logs-analysis,0,0
+2026-12-05,logs-analysis,0,0
 2026-11-22,mask-detection,0,0
 2026-11-23,mask-detection,0,0
 2026-11-24,mask-detection,0,0
@@ -279,6 +279,7 @@ date,repository,clones,views
 2026-12-03,mask-detection,0,0
 2026-12-04,mask-detection,2,0
 2026-12-05,mask-detection,0,0
+2026-11-22,matchid-backend,0,0
 2026-11-23,matchid-backend,0,0
 2026-11-24,matchid-backend,0,0
 2026-11-25,matchid-backend,0,0
@@ -291,8 +292,7 @@ date,repository,clones,views
 2026-12-02,matchid-backend,0,0
 2026-12-03,matchid-backend,0,0
 2026-12-04,matchid-backend,0,0
-2026-12-05,matchid-backend,0,0
-2026-12-06,matchid-backend,0,0
+2026-12-05,matchid-backend,1,0
 2026-11-13,mopidy.js,1,0
 2026-11-14,mopidy.js,0,0
 2026-11-15,mopidy.js,0,0
@@ -349,7 +349,6 @@ date,repository,clones,views
 2026-12-03,mybottender,0,0
 2026-12-04,mybottender,0,0
 2026-12-05,mybottender,0,0
-2026-11-21,myhubot,0,0
 2026-11-22,myhubot,0,0
 2026-11-23,myhubot,0,0
 2026-11-24,myhubot,0,0
@@ -363,7 +362,7 @@ date,repository,clones,views
 2026-12-02,myhubot,0,0
 2026-12-03,myhubot,0,0
 2026-12-04,myhubot,1,0
-2026-11-22,nerf,0,0
+2026-12-05,myhubot,0,1
 2026-11-23,nerf,0,0
 2026-11-24,nerf,0,0
 2026-11-25,nerf,0,0
@@ -377,7 +376,7 @@ date,repository,clones,views
 2026-12-03,nerf,2,0
 2026-12-04,nerf,0,0
 2026-12-05,nerf,0,0
-2026-11-21,newsapp,0,0
+2026-12-06,nerf,1,0
 2026-11-22,newsapp,0,0
 2026-11-23,newsapp,2,0
 2026-11-24,newsapp,0,0
@@ -391,6 +390,7 @@ date,repository,clones,views
 2026-12-02,newsapp,0,0
 2026-12-03,newsapp,1,0
 2026-12-04,newsapp,0,0
+2026-12-05,newsapp,1,0
 2026-11-22,newssummary,1,0
 2026-11-23,newssummary,1,0
 2026-11-24,newssummary,1,0
@@ -405,7 +405,6 @@ date,repository,clones,views
 2026-12-03,newssummary,1,0
 2026-12-04,newssummary,1,0
 2026-12-05,newssummary,1,0
-2026-11-21,ngTwitterApp,0,0
 2026-11-22,ngTwitterApp,0,0
 2026-11-23,ngTwitterApp,0,0
 2026-11-24,ngTwitterApp,0,0
@@ -419,6 +418,7 @@ date,repository,clones,views
 2026-12-02,ngTwitterApp,1,0
 2026-12-03,ngTwitterApp,0,0
 2026-12-04,ngTwitterApp,1,0
+2026-12-05,ngTwitterApp,0,0
 2026-11-22,object-detection,0,0
 2026-11-23,object-detection,2,1
 2026-11-24,object-detection,1,1
@@ -433,7 +433,6 @@ date,repository,clones,views
 2026-12-03,object-detection,2,2
 2026-12-04,object-detection,6,0
 2026-12-05,object-detection,1,1
-2026-11-22,object-detection-frontend,0,1
 2026-11-23,object-detection-frontend,0,0
 2026-11-24,object-detection-frontend,0,0
 2026-11-25,object-detection-frontend,0,0
@@ -447,7 +446,7 @@ date,repository,clones,views
 2026-12-03,object-detection-frontend,0,0
 2026-12-04,object-detection-frontend,0,0
 2026-12-05,object-detection-frontend,0,0
-2026-11-21,piac-bot,0,0
+2026-12-06,object-detection-frontend,1,0
 2026-11-22,piac-bot,0,0
 2026-11-23,piac-bot,0,0
 2026-11-24,piac-bot,0,0
@@ -461,8 +460,7 @@ date,repository,clones,views
 2026-12-02,piac-bot,0,0
 2026-12-03,piac-bot,0,0
 2026-12-04,piac-bot,2,0
-2026-11-21,playlists,0,0
-2026-11-22,playlists,7,1
+2026-12-05,piac-bot,0,0
 2026-11-23,playlists,1,0
 2026-11-24,playlists,5,0
 2026-11-25,playlists,5,1
@@ -475,8 +473,8 @@ date,repository,clones,views
 2026-12-02,playlists,1,0
 2026-12-03,playlists,2,0
 2026-12-04,playlists,3,1
-2026-11-21,PresentationTechnique,0,0
-2026-11-22,PresentationTechnique,0,0
+2026-12-05,playlists,0,0
+2026-12-06,playlists,1,0
 2026-11-23,PresentationTechnique,0,0
 2026-11-24,PresentationTechnique,0,0
 2026-11-25,PresentationTechnique,0,0
@@ -489,7 +487,8 @@ date,repository,clones,views
 2026-12-02,PresentationTechnique,0,0
 2026-12-03,PresentationTechnique,0,0
 2026-12-04,PresentationTechnique,0,0
-2026-11-21,priceminister,0,0
+2026-12-05,PresentationTechnique,0,0
+2026-12-06,PresentationTechnique,0,0
 2026-11-22,priceminister,0,0
 2026-11-23,priceminister,0,0
 2026-11-24,priceminister,0,0
@@ -503,7 +502,7 @@ date,repository,clones,views
 2026-12-02,priceminister,0,0
 2026-12-03,priceminister,0,0
 2026-12-04,priceminister,0,0
-2026-11-22,qrcode-reader,0,0
+2026-12-05,priceminister,1,0
 2026-11-23,qrcode-reader,0,0
 2026-11-24,qrcode-reader,0,0
 2026-11-25,qrcode-reader,0,0
@@ -517,8 +516,7 @@ date,repository,clones,views
 2026-12-03,qrcode-reader,1,0
 2026-12-04,qrcode-reader,1,0
 2026-12-05,qrcode-reader,0,0
-2026-11-21,reachy_mini_homeassistant,1,0
-2026-11-22,reachy_mini_homeassistant,0,0
+2026-12-06,qrcode-reader,0,0
 2026-11-23,reachy_mini_homeassistant,6,0
 2026-11-24,reachy_mini_homeassistant,0,0
 2026-11-25,reachy_mini_homeassistant,0,0
@@ -531,8 +529,8 @@ date,repository,clones,views
 2026-12-02,reachy_mini_homeassistant,1,0
 2026-12-03,reachy_mini_homeassistant,0,0
 2026-12-04,reachy_mini_homeassistant,0,0
-2026-11-21,recettes,0,0
-2026-11-22,recettes,0,0
+2026-12-05,reachy_mini_homeassistant,0,0
+2026-12-06,reachy_mini_homeassistant,0,0
 2026-11-23,recettes,0,0
 2026-11-24,recettes,0,0
 2026-11-25,recettes,0,0
@@ -545,8 +543,8 @@ date,repository,clones,views
 2026-12-02,recettes,0,0
 2026-12-03,recettes,0,0
 2026-12-04,recettes,0,0
-2026-11-21,rhasspy-handler,1,0
-2026-11-22,rhasspy-handler,0,0
+2026-12-05,recettes,0,0
+2026-12-06,recettes,0,0
 2026-11-23,rhasspy-handler,1,1
 2026-11-24,rhasspy-handler,0,1
 2026-11-25,rhasspy-handler,3,0
@@ -559,6 +557,8 @@ date,repository,clones,views
 2026-12-02,rhasspy-handler,1,1
 2026-12-03,rhasspy-handler,0,0
 2026-12-04,rhasspy-handler,0,1
+2026-12-05,rhasspy-handler,0,4
+2026-12-06,rhasspy-handler,5,1
 2026-11-22,simple-streaming-gateway,0,0
 2026-11-23,simple-streaming-gateway,0,0
 2026-11-24,simple-streaming-gateway,0,0
@@ -573,7 +573,6 @@ date,repository,clones,views
 2026-12-03,simple-streaming-gateway,0,0
 2026-12-04,simple-streaming-gateway,1,0
 2026-12-05,simple-streaming-gateway,0,0
-2026-11-22,stats,7,0
 2026-11-23,stats,3,0
 2026-11-24,stats,21,0
 2026-11-25,stats,12,0
@@ -587,7 +586,7 @@ date,repository,clones,views
 2026-12-03,stats,0,0
 2026-12-04,stats,4,0
 2026-12-05,stats,14,0
-2026-11-21,SubMusic,0,0
+2026-12-06,stats,9,0
 2026-11-22,SubMusic,0,0
 2026-11-23,SubMusic,0,0
 2026-11-24,SubMusic,2,0
@@ -601,8 +600,7 @@ date,repository,clones,views
 2026-12-02,SubMusic,0,0
 2026-12-03,SubMusic,0,0
 2026-12-04,SubMusic,0,0
-2026-11-21,telegraf-influxdb-grafana-docker,0,1
-2026-11-22,telegraf-influxdb-grafana-docker,0,0
+2026-12-05,SubMusic,0,0
 2026-11-23,telegraf-influxdb-grafana-docker,0,0
 2026-11-24,telegraf-influxdb-grafana-docker,1,0
 2026-11-25,telegraf-influxdb-grafana-docker,1,0
@@ -615,7 +613,8 @@ date,repository,clones,views
 2026-12-02,telegraf-influxdb-grafana-docker,0,1
 2026-12-03,telegraf-influxdb-grafana-docker,0,0
 2026-12-04,telegraf-influxdb-grafana-docker,0,0
-2026-11-22,temp-sigfox,0,0
+2026-12-05,telegraf-influxdb-grafana-docker,1,0
+2026-12-06,telegraf-influxdb-grafana-docker,0,1
 2026-11-23,temp-sigfox,0,1
 2026-11-24,temp-sigfox,0,0
 2026-11-25,temp-sigfox,0,0
@@ -629,7 +628,7 @@ date,repository,clones,views
 2026-12-03,temp-sigfox,0,0
 2026-12-04,temp-sigfox,0,0
 2026-12-05,temp-sigfox,1,0
-2026-11-21,tkasme,0,0
+2026-12-06,temp-sigfox,1,0
 2026-11-22,tkasme,0,0
 2026-11-23,tkasme,0,0
 2026-11-24,tkasme,0,0
@@ -643,7 +642,7 @@ date,repository,clones,views
 2026-12-02,tkasme,1,0
 2026-12-03,tkasme,0,0
 2026-12-04,tkasme,0,0
-2026-11-21,velo.club,0,0
+2026-12-05,tkasme,0,0
 2026-11-22,velo.club,0,0
 2026-11-23,velo.club,0,0
 2026-11-24,velo.club,0,0
@@ -657,8 +656,7 @@ date,repository,clones,views
 2026-12-02,velo.club,0,0
 2026-12-03,velo.club,0,0
 2026-12-04,velo.club,1,0
-2026-11-21,vimwiki,1,0
-2026-11-22,vimwiki,0,0
+2026-12-05,velo.club,0,0
 2026-11-23,vimwiki,0,0
 2026-11-24,vimwiki,0,0
 2026-11-25,vimwiki,0,0
@@ -671,3 +669,5 @@ date,repository,clones,views
 2026-12-02,vimwiki,1,0
 2026-12-03,vimwiki,0,0
 2026-12-04,vimwiki,1,0
+2026-12-05,vimwiki,1,0
+2026-12-06,vimwiki,1,0
