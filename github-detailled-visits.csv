@@ -1,6 +1,6 @@
 path,title,count,uniques,repository
 /cristianpb/alchemy-machine,Overview,1,1,alchemy-machine
-/cristianpb/analytics-google,Overview,4,3,analytics-google
+/cristianpb/analytics-google,Overview,3,3,analytics-google
 /cristianpb/analytics-google/blob/master/.eslintrc.cjs,/blob/master/.eslintrc.cjs,1,1,analytics-google
 /cristianpb/analytics-google/commit/b3c78072ac7faecf7a18d2cbcb4df12d7d677447,/commit/b3c78072ac7faecf7a18d2cbcb4df12d7d677447,1,1,analytics-google
 /cristianpb/deces-dataprep/blob/dev/README.md,/blob/dev/README.md,1,1,deces-dataprep
@@ -17,11 +17,12 @@ path,title,count,uniques,repository
 /cristianpb/hubot-velib/issues,/issues,1,1,hubot-velib
 /cristianpb/infolettre-lab-ia/blob/master/docs/sitemap.xml,/blob/master/docs/sitemap.xml,2,2,infolettre-lab-ia
 /cristianpb/infolettre-lab-ia/blob/gh-pages/en/sitemap.xml,/blob/gh-pages/en/sitemap.xml,1,1,infolettre-lab-ia
-/cristianpb/muse/forks,/forks,9,9,muse
+/cristianpb/muse/forks,/forks,10,10,muse
 /cristianpb/muse/compare,/compare,2,2,muse
 /cristianpb/muse/graphs/commit-activity,/graphs/commit-activity,1,1,muse
 /cristianpb/muse/issues/1,/issues/1,1,1,muse
 /cristianpb/muse/issues/15,/issues/15,1,1,muse
+/cristianpb/muse/issues/28,/issues/28,1,1,muse
 /cristianpb/muse/issues/47,/issues/47,1,1,muse
 /cristianpb/myhubot,Overview,1,1,myhubot
 /cristianpb/object-detection,Overview,4,3,object-detection
@@ -34,8 +35,8 @@ path,title,count,uniques,repository
 /cristianpb/object-detection-frontend,Overview,1,1,object-detection-frontend
 /cristianpb/object-detection-frontend/blob/master/.gitignore,/blob/master/.gitignore,1,1,object-detection-frontend
 /cristianpb/object-detection-frontend/blob/master/Dockerfile,/blob/master/Dockerfile,1,1,object-detection-frontend
-/cristianpb/playlists,Overview,1,1,playlists
 /cristianpb/playlists/blob/master/.eslintignore,/blob/master/.eslintignore,1,1,playlists
+/cristianpb/playlists/blob/master/.prettierignore,/blob/master/.prettierignore,1,1,playlists
 /cristianpb/priceminister,Overview,1,1,priceminister
 /cristianpb/rhasspy-handler,Overview,2,2,rhasspy-handler
 /cristianpb/rhasspy-handler/pulls,/pulls,2,2,rhasspy-handler
